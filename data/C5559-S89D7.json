@@ -263,10 +263,11 @@
       "eotCauses": [],
       "payment": "prior",
       "paymentDue": "",
-      "status": "issued",
+      "status": "changes",
       "sign": null,
-      "note": "",
-      "example": false
+      "note": "rejected\n",
+      "example": false,
+      "changeRequestedAt": "2026-12-01T13:24:52.001Z"
     },
     {
       "id": "v1795475901402",
@@ -296,5 +297,5 @@
       "changeRequestedAt": "2026-12-01T13:21:29.742Z"
     }
   ],
-  "updatedAt": "2026-12-01T13:24:20.001Z"
+  "updatedAt": "2026-12-01T13:24:52.001Z"
 }
