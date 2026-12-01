@@ -286,11 +286,12 @@
       "eotCauses": [],
       "payment": "prior",
       "paymentDue": "",
-      "status": "issued",
+      "status": "changes",
       "sign": null,
-      "note": "",
-      "example": false
+      "note": "owner supply, original fan removed and to be refunded",
+      "example": false,
+      "changeRequestedAt": "2026-12-01T13:21:29.742Z"
     }
   ],
-  "updatedAt": "2026-11-23T23:19:06.245Z"
+  "updatedAt": "2026-12-01T13:21:29.742Z"
 }
