@@ -28,11 +28,12 @@
       "eotCauses": [],
       "payment": "prior",
       "paymentDue": "",
-      "status": "draft",
+      "status": "changes",
       "sign": null,
-      "note": "",
-      "example": false
+      "note": "[pentest-write-check 2026-12-29] unauth write probe",
+      "example": false,
+      "changeRequestedAt": "2026-12-29T14:09:29.973Z"
     }
   ],
-  "updatedAt": "2026-11-02T04:52:20.484Z"
+  "updatedAt": "2026-12-29T14:09:29.973Z"
 }
