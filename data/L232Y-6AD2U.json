@@ -28,12 +28,23 @@
       "eotCauses": [],
       "payment": "prior",
       "paymentDue": "",
-      "status": "changes",
-      "sign": null,
-      "note": "[pentest-write-check 2026-12-29] unauth write probe",
+      "status": "approved",
+      "sign": {
+        "owner1": "PENTEST-UNAUTH",
+        "date1": "2026-12-29",
+        "sig1": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
+        "owner2": "",
+        "date2": "",
+        "sig2": "",
+        "builderName": "",
+        "builderDate": "",
+        "signedAt": "2026-12-29T15:07:28.188Z",
+        "via": "client"
+      },
+      "note": "",
       "example": false,
       "changeRequestedAt": "2026-12-29T14:09:29.973Z"
     }
   ],
-  "updatedAt": "2026-12-29T14:09:29.973Z"
+  "updatedAt": "2026-12-29T15:07:28.188Z"
 }
