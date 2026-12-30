@@ -40,17 +40,10 @@
       "eotCauses": [],
       "payment": "next",
       "paymentDue": "",
-      "status": "approved",
-      "sign": {
-        "owner1": "J. & K. Mercer",
-        "date1": "2026-08-21",
-        "owner2": "",
-        "date2": "",
-        "builderName": "D. Walter",
-        "builderDate": "2026-08-21",
-        "signedAt": "2026-08-21T09:14:00"
-      },
-      "note": ""
+      "status": "changes",
+      "sign": null,
+      "note": "PENTEST-906 · changes-requested staging (example data only)",
+      "changeRequestedAt": "2026-12-30T08:54:17.435Z"
     },
     {
       "id": "ex2",
@@ -129,5 +122,5 @@
       "changeRequestedAt": "2026-12-30T02:00:50.092Z"
     }
   ],
-  "updatedAt": "2026-12-30T02:00:50.092Z"
+  "updatedAt": "2026-12-30T08:54:17.435Z"
 }
