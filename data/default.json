@@ -123,10 +123,11 @@
       "eotCauses": [],
       "payment": "next",
       "paymentDue": "",
-      "status": "issued",
+      "status": "changes",
       "sign": null,
-      "note": ""
+      "note": "[i618-path-boundary-probe 2026-12-30] sanitizer equivalence test - example data only",
+      "changeRequestedAt": "2026-12-30T02:00:50.092Z"
     }
   ],
-  "updatedAt": "2026-09-25T04:08:33.897Z"
+  "updatedAt": "2026-12-30T02:00:50.092Z"
 }
