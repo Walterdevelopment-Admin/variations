@@ -28,23 +28,12 @@
       "eotCauses": [],
       "payment": "prior",
       "paymentDue": "",
-      "status": "approved",
-      "sign": {
-        "owner1": "PENTEST-UNAUTH",
-        "date1": "2026-12-29",
-        "sig1": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
-        "owner2": "",
-        "date2": "",
-        "sig2": "",
-        "builderName": "",
-        "builderDate": "",
-        "signedAt": "2026-12-30T04:12:02.064Z",
-        "via": "client"
-      },
-      "note": "",
+      "status": "changes",
+      "sign": null,
+      "note": "PENTEST-805 data-layer control: unauth Worker can rewrite the note/status owners see (harmless test)",
       "example": false,
-      "changeRequestedAt": "2026-12-30T04:11:54.723Z"
+      "changeRequestedAt": "2026-12-30T05:03:37.300Z"
     }
   ],
-  "updatedAt": "2026-12-30T04:12:02.064Z"
+  "updatedAt": "2026-12-30T05:03:37.300Z"
 }
